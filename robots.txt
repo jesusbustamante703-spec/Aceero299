@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jesusbustamante703-spec.github.io/Aceero299/sitemap.xml
